@@ -1,0 +1,269 @@
+<a href="index.html" class="back-btn">← Back</a>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<section class="hero">
+
+<h2>🍫 Big Chocolate Quiz 🍭</h2>
+
+<div class="game-box">
+
+    <p class="question">What does “Science” mean?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Наука</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Шоколад</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Машина</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">What does “Factory” mean?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Фабрика</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Лифт</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Водопад</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">What does “Energy” mean?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Энергия</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Инструкция</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Трубы</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">What does “Machines” mean?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Машины</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Шанс</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Общество</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">What does “Waterfall” mean?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Водопад</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Лифт</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Частицы</button>
+
+    <div class="result"></div>
+
+</div>
+
+</section>
+
+
+<section class="hero">
+
+<h2>🎬 Guess the English Word</h2>
+
+<div class="game-box">
+
+    <p class="question">Как по-английски “гений”?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Genius</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Factory</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Energy</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">Как по-английски “машины”?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Machines</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Mystery</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Chance</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">Как по-английски “водопад”?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Waterfall</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Problems</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Science</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">Как по-английски “энергия”?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Energy</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Work</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Light</button>
+
+    <div class="result"></div>
+
+</div>
+
+</section>
+<section class="hero">
+
+<h2>🎥 Movie Questions</h2>
+
+<div class="game-box">
+
+    <p class="question">Who owns the chocolate factory?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Willy Wonka</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Charlie</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Spider-Man</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">What is inside the factory?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Chocolate</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Dinosaurs</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Cars</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">What color is the chocolate river?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Brown</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Blue</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Green</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">Is the factory ordinary?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">No</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Yes</button>
+
+    <div class="result"></div>
+
+</div>
+
+</section>
+<section class="hero">
+
+<h2>🍬 Find the Extra Word</h2>
+
+<div class="game-box">
+
+    <p class="question">Which word is NOT about science?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, false)">Energy</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Machines</button>
+    <button class="game-btn" onclick="checkAnswer(this, true)">Chocolate</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">Which word is NOT from the movie theme?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, false)">Factory</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Waterfall</button>
+    <button class="game-btn" onclick="checkAnswer(this, true)">Basketball</button>
+
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p class="question">Which word means technology?</p>
+
+    <button class="game-btn" onclick="checkAnswer(this, true)">Machines</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">Candy</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">River</button>
+
+    <div class="result"></div>
+
+</div>
+
+</section>
+<h2>✨ True or False</h2>
+
+<div class="game-box">
+
+    <p>The factory has machines.</p>
+    <button class="game-btn" onclick="checkAnswer(this, true)">True</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">False</button>
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p>Chocolate river is green.</p>
+    <button class="game-btn" onclick="checkAnswer(this, false)">True</button>
+    <button class="game-btn" onclick="checkAnswer(this, true)">False</button>
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p>Willy Wonka is a genius.</p>
+    <button class="game-btn" onclick="checkAnswer(this, true)">True</button>
+    <button class="game-btn" onclick="checkAnswer(this, false)">False</button>
+    <div class="result"></div>
+
+</div>
+
+<div class="game-box">
+
+    <p>The factory is ordinary.</p>
+    <button class="game-btn" onclick="checkAnswer(this, false)">True</button>
+    <button class="game-btn" onclick="checkAnswer(this, true)">False</button>
+    <div class="result"></div>
+
+</div>
+
+</section>
+<script>
+function checkAnswer(btn, correct) {
+    let result = btn.parentElement.querySelector(".result");
+
+    if (correct) {
+        result.innerHTML = "✅ Correct!";
+        result.style.color = "lightgreen";
+    } else {
+        result.innerHTML = "❌ Wrong!";
+        result.style.color = "red";
+    }
+}
+</script>

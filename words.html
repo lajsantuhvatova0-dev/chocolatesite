@@ -1,0 +1,127 @@
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<a href="index.html" class="back-btn">← Back</a>
+<section class="cards">
+
+<div class="card" onclick="showImage(this)">
+    <h3>Particles</h3>
+    <p>Частицы</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="factory.jpg" class="hidden-image">
+    <h3>Factory</h3>
+    <p>Фабрика</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="work.jpg" class="hidden-image">
+    <h3>Work</h3>
+    <p>Работать</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="genius.jpg" class="hidden-image">
+    <h3>Genius</h3>
+    <p>Гений</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="problems.jpg" class="hidden-image">
+    <h3>Problems</h3>
+    <p>Проблемы / задачи</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="secret recipes.jpg" class="hidden-image">
+    <h3>Secret Recipes</h3>
+    <p>Секретные рецепты</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="impossible.jpg" class="hidden-image">
+    <h3>Smoke Rising</h3>
+    <p>Дым поднимается</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Chimneys</h3>
+    <p>Трубы</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="machines.jpg" class="hidden-image">
+    <h3>Machines</h3>
+    <p>Машины</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="amazing.jpg" class="hidden-image">
+    <h3>Amazing</h3>
+    <p>Удивительная</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="mystery.jpg" class="hidden-image">
+    <h3>Mystery</h3>
+    <p>Загадка</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <img src="imagine.jpg" class="hidden-image">
+    <h3>Imagine</h3>
+    <p>Мечтать</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Chance</h3>
+    <p>Шанс</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Instruction</h3>
+    <p>Инструкция</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Science</h3>
+    <p>Наука</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Energy</h3>
+    <p>Энергия</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Waterfall</h3>
+    <p>Водопад</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Elevator</h3>
+    <p>Лифт</p>
+</div>
+
+<div class="card" onclick="showImage(this)">
+    <h3>Impossible</h3>
+    <p>Невозможно</p>
+</div>
+
+</section>
+<script>
+function showImage(card) {
+
+    let img = card.querySelector(".hidden-image");
+
+    if (!img) return;
+
+    if (img.style.display === "block") {
+        img.style.display = "none";
+    } else {
+        img.style.display = "block";
+    }
+
+}
+</script>
